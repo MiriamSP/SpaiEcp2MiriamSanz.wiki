@@ -4,7 +4,7 @@
 
 Se debe implementar el método **NameGenFormat**
 
-Representa el nombre en formato genérico: como “Mr./Mrs.” Apellido 
+Representa el nombre en formato genérico: como _Mr./Mrs. Apellido_ 
 
 ***
-Ejemplo: Mr/Mrs Sanz
+Ejemplo: _Mr/Mrs Sanz_
