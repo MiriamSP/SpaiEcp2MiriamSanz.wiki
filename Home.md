@@ -12,3 +12,5 @@ El proyecto consta básicamente de cuatro clases:
 
 En este proyecto se propondrán **9** mejoras (_Feature 01..Feature 09_).
 
+[FEATURE.01](https://github.com/MiriamSP/SpaiEcp2MiriamSanz/wiki/FEATURE.01.sumCoord)
+
