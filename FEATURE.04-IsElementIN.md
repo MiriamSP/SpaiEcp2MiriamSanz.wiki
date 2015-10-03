@@ -1,4 +1,4 @@
-Class DecimalCollection
+# Class DecimalCollection
 
 ***
 Se debe implementar el metodo **IsElementIN**
