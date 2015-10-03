@@ -21,3 +21,6 @@ En este proyecto se propondrán **9** mejoras (_Feature 01..Feature 09_).
 [FEATURE.04.nameGenFormat](https://github.com/MiriamSP/SpaiEcp2MiriamSanz/wiki/FEATURE.04.nameGenFormat)
 
 [FEATURE.05.isElementIN](https://github.com/MiriamSP/SpaiEcp2MiriamSanz/wiki/FEATURE.05.isElementIN)
+
+[FEATURE.06.isElementIN](https://github.com/MiriamSP/SpaiEcp2MiriamSanz/wiki/FEATURE.06.lower)
+
