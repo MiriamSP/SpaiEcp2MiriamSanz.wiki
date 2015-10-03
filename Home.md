@@ -33,4 +33,4 @@ En este proyecto se propondrán **9** mejoras (_Feature 01..Feature 09_):
 
 ***
 
-[Pulsa aquí para obtener mas información para los despliegues](https://github.com/MiriamSP/SpaiEcp2MiriamSanz/wiki/INFO_DESPLIEGUE)
+[Pulsa aquí para obtener mas información de los despliegues](https://github.com/MiriamSP/SpaiEcp2MiriamSanz/wiki/INFO_DESPLIEGUE)
