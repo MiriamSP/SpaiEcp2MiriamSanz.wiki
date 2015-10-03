@@ -18,3 +18,4 @@ En este proyecto se propondrán **9** mejoras (_Feature 01..Feature 09_).
 
 [FEATURE.03.nameFormatEN](https://github.com/MiriamSP/SpaiEcp2MiriamSanz/wiki/FEATURE.03.nameFormatEN)
 
+[FEATURE.04.nameGenFormat](https://github.com/MiriamSP/SpaiEcp2MiriamSanz/wiki/FEATURE.04.nameGenFormat)
