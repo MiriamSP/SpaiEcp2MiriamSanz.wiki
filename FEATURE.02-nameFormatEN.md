@@ -1,7 +1,7 @@
 # Class USER
 ***
 
-Se debe implementar el método **NameFormatEN**
+Se debe implementar el método **nameFormatEN**
 
 Representa el nombre en formato inglés: _Apellido, Nombre_
 
