@@ -22,5 +22,13 @@ En este proyecto se propondrán **9** mejoras (_Feature 01..Feature 09_).
 
 [FEATURE.05.isElementIN](https://github.com/MiriamSP/SpaiEcp2MiriamSanz/wiki/FEATURE.05.isElementIN)
 
-[FEATURE.06.isElementIN](https://github.com/MiriamSP/SpaiEcp2MiriamSanz/wiki/FEATURE.06.lower)
+[FEATURE.06.lower](https://github.com/MiriamSP/SpaiEcp2MiriamSanz/wiki/FEATURE.06.lower)
+
+[FEATURE.07.divide](https://github.com/MiriamSP/SpaiEcp2MiriamSanz/wiki/FEATURE.07.divide)
+
+[FEATURE.08.isHigher](https://github.com/MiriamSP/8SpaiEcp2MiriamSanz/wiki/FEATURE.08.isHigher)
+
+[FEATURE.09.isLower](https://github.com/MiriamSP/8SpaiEcp2MiriamSanz/wiki/FEATURE.09.isLower)
+
+
 
