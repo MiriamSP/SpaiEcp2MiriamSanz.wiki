@@ -3,7 +3,9 @@
 
 * Comprueba el comportamiento de los test.
 
-* Fusiona con developer.
+* Si no hay errores, funsiona con la rama develop.
+
+* Ya puedes cerrar el ticket!
 
 Si tienes algún problema indícalo en el ticket correspondiente.
 
