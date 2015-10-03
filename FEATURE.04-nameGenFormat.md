@@ -2,7 +2,7 @@
 
 ***
 
-Se debe implementar el método **NameGenFormat**
+Se debe implementar el método **nameGenFormat**
 
 Representa el nombre en formato genérico como _Mr./Mrs. Apellido_ 
 
