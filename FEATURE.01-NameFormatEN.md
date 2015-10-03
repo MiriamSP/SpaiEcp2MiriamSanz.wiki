@@ -3,8 +3,8 @@
 
 Se debe implementar el método **NameFormatEN**
 
-Representa el nombre en formato inglés: Apellido, Nombre
+Representa el nombre en formato inglés: _Apellido, Nombre
 
 ***
 
-Ejemplo: Sanz, Miriam
+Ejemplo: _Sanz, Miriam
